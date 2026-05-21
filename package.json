@@ -1,0 +1,26 @@
+{
+  "name": "interview_payoneer",
+  "version": "1.0.0",
+  "description": "Expense manager backend service with MVC architecture and direct MongoDB access",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "joi": "^17.13.3",
+    "mongodb": "^6.18.0",
+    "pino": "^9.11.0",
+    "pino-http": "^10.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
